@@ -1,0 +1,9 @@
+# FilingLens 依赖
+# 安装：.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+edgartools>=6.0      # SEC EDGAR 解析（XBRL / 章节抽取 / 财报）
+flask>=3.0           # Web 服务
+yfinance>=0.2.40     # 行情与财报发布日
+pandas>=2.0          # 数据处理
+requests>=2.31       # 调用 DeepSeek
+duckdb>=1.0          # 本地缓存（预留）

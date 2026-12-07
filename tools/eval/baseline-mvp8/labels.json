@@ -1,0 +1,336 @@
+{
+ "labeled_by": "模型初标（未人工复核）",
+ "updated_at": "2026-10-17T09:54:33",
+ "labels": {
+  "AAPL/000079/risk_factors/modified/001": {
+   "label": "y",
+   "why": "删掉了「缓释能力有限」这个分句，是真实编辑",
+   "at": "2026-10-17T09:54:33"
+  },
+  "AAPL/000079/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一处论述被重写并合并，内容确实变了",
+   "at": "2026-10-17T09:54:33"
+  },
+  "AAPL/000079/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "AAPL/000079/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版把「gross margins」扩成「net sales and gross margins」，风险范围实质扩大 —— 漏报",
+   "at": "2026-10-17T09:54:33"
+  },
+  "AAPL/000079/risk_factors/added/005": {
+   "label": "n",
+   "why": "旧版有同义句「There can be no assurance as to the outcome of these examinations」(0.18) 与「The outcome of litigation ... is inherently uncertain」(0.50)，属改写漏配",
+   "at": "2026-10-17T09:54:33"
+  },
+  "AAPL/000079/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版该句确已消失，另一期最像的只有 0.29",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/management_discussion/modified/001": {
+   "label": "y",
+   "why": "EBITDA 调节表年份整体前移，数字全变",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/management_discussion/modified/002": {
+   "label": "y",
+   "why": "毛利率由 7.3%/(4.8)% 改为 26.0%/7.3%，数字变了",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/management_discussion/unchanged/003": {
+   "label": "y",
+   "why": "只删掉 partnered/unpartnered 限定词，风险含义未变",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/management_discussion/unchanged/004": {
+   "label": "n",
+   "why": "「will be provided」→「was provided」，由未来义务变成已完成事实，实质变了 —— 漏报",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/management_discussion/added/005": {
+   "label": "y",
+   "why": "新增 2025 年 7 月终止 €250M 授信额度的事实，旧版无对应句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/management_discussion/removed/006": {
+   "label": "y",
+   "why": "旧版「经营现金流主要来自合作项目」那段确已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/risk_factors/modified/001": {
+   "label": "y",
+   "why": "现金及投资 396.8M→476.4M，日期与数字都变了",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一 HR 风险按 2024/2025 情形重写",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同（含原文笔误 the our business）",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "intellectual property rights→IP rights，纯缩写",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「已就很可能发生的负债计提」的表述，旧版无对应句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "EVO/040767/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版「已优先推进战略重置」那句已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "GOOGL/000018/risk_factors/modified/001": {
+   "label": "y",
+   "why": "新增 significant and increasing costs and new liabilities，并删掉销售团队分句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "GOOGL/000018/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一句框架下违规情形清单整体换掉",
+   "at": "2026-10-17T09:54:33"
+  },
+  "GOOGL/000018/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "GOOGL/000018/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "实质未变；句首「Table of Contents Alphabet Inc.」是页眉残留，属归一化没吃掉的噪声",
+   "at": "2026-10-17T09:54:33"
+  },
+  "GOOGL/000018/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增 2026 年 1 月 OECD Side-by-Side Safe Harbor 事实",
+   "at": "2026-10-17T09:54:33"
+  },
+  "GOOGL/000018/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版围绕 2023 年行政令的不确定性整段消失，新版换成 2025 年放松监管口径",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MSFT/323660/risk_factors/modified/001": {
+   "label": "y",
+   "why": "句式重构，并新增 increasing use of agentic AI",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MSFT/323660/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一风险重写：从「若我们提供…」改为「这些后果可能引发…」",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MSFT/323660/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MSFT/323660/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版新增 fines and penalties 这一具体后果，实质变了 —— 漏报",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MSFT/323660/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增对半导体/网络设备/供电/制冷等具体短缺项的列举，旧版只有笼统的 supply or quality problems",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MSFT/323660/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版该过渡句（泛泛而谈）已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MU/000023/risk_factors/modified/001": {
+   "label": "n",
+   "why": "只多了一个逗号，normalize 没吃掉标点差异，属噪声 —— 应判未变",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MU/000023/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一信用市场风险重写，并扩充 banking system / debt capital markets",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MU/000023/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MU/000023/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "仍指向同一 Note 20，只删掉注释标题，实质未变",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MU/000023/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「供需反转导致 ASP 下行」的论述",
+   "at": "2026-10-17T09:54:33"
+  },
+  "MU/000023/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版「过去已受不利影响」的事实陈述消失，新版只留前瞻版本（最像 0.42 但语义不同）",
+   "at": "2026-10-17T09:54:33"
+  },
+  "NVDA/000021/risk_factors/modified/001": {
+   "label": "y",
+   "why": "出口管制论述重写：收紧→更严格，并删掉竞争对手对比分句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "NVDA/000021/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一投资风险重写，改动实质",
+   "at": "2026-10-17T09:54:33"
+  },
+  "NVDA/000021/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "NVDA/000021/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版在诉讼类型清单里新增 intellectual property，范围扩大 —— 漏报",
+   "at": "2026-10-17T09:54:33"
+  },
+  "NVDA/000021/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「有利于外国竞争对手」的后果句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "NVDA/000021/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版 UVEU/NVEU 那句已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "PLTR/000011/risk_factors/modified/001": {
+   "label": "n",
+   "why": "旧版「42」页码把两句并成一句，相似度被稀释；实际只是措辞微调，属切分 artifact",
+   "at": "2026-10-17T09:54:33"
+  },
+  "PLTR/000011/risk_factors/modified/002": {
+   "label": "y",
+   "why": "新版扩充了「制造或强化误解与虚假信息」的情形",
+   "at": "2026-10-17T09:54:33"
+  },
+  "PLTR/000011/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "PLTR/000011/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "只补了 (\"CPPA\") 缩写定义，纯形式",
+   "at": "2026-10-17T09:54:33"
+  },
+  "PLTR/000011/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增印第安纳、肯塔基、罗德岛三州立法",
+   "at": "2026-10-17T09:54:33"
+  },
+  "PLTR/000011/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版回购授权那段已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SKIN/017376/risk_factors/modified/001": {
+   "label": "n",
+   "why": "旧版「42」页码把正文与下一节标题并进同一句，差异全是串行 artifact",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SKIN/017376/risk_factors/modified/002": {
+   "label": "n",
+   "why": "「Any of the above may…」与「If we fail to manage our inventory…」是两句无关的话，被硬凑成对",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SKIN/017376/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "仅 we expect to continue to increase→we aim to increase，风险含义未变",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SKIN/017376/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "仅把 For example 改成 In addition",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SKIN/017376/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增欧盟 conformity assessment 程序说明",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SKIN/017376/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版行政令举例那段已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SNDK/057406/risk_factors/modified/001": {
+   "label": "y",
+   "why": "删掉了 we included in our certificate of incorporation 与尾部后果分句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SNDK/057406/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一赔偿义务句扩充（付款可能重大、涉及分拆税负）",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SNDK/057406/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SNDK/057406/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "original equipment manufacturer→OEM，纯缩写",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SNDK/057406/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增业绩波动受 AI 数据中心投资影响的论述",
+   "at": "2026-10-17T09:54:33"
+  },
+  "SNDK/057406/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版该章程条款句已消失",
+   "at": "2026-10-17T09:54:33"
+  },
+  "XOM/000045/risk_factors/modified/001": {
+   "label": "y",
+   "why": "删掉了「已开始适用于部分竞争对手」这一事实",
+   "at": "2026-10-17T09:54:33"
+  },
+  "XOM/000045/risk_factors/modified/002": {
+   "label": "y",
+   "why": "新增 licensing 与「受资助团体间接影响审批」的情形",
+   "at": "2026-10-17T09:54:33"
+  },
+  "XOM/000045/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T09:54:33"
+  },
+  "XOM/000045/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "alternative energy sources→solutions to reduce emissions，所指范围实质变了 —— 漏报",
+   "at": "2026-10-17T09:54:33"
+  },
+  "XOM/000045/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「没有支持性政策净投资无法实现」的判断句",
+   "at": "2026-10-17T09:54:33"
+  },
+  "XOM/000045/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版大宗衍生品亏损那句已消失",
+   "at": "2026-10-17T09:54:33"
+  }
+ }
+}

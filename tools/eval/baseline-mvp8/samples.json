@@ -1,0 +1,1091 @@
+{
+ "built_at": "2026-10-17T09:56:37",
+ "seed": 20261017,
+ "thresholds": {
+  "RELATED": 0.34,
+  "UNCHANGED": 0.82,
+  "MIN_SENT_LEN": 30
+ },
+ "pairs": [
+  {
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "old_acc": "0000320193-24-000123",
+   "new_acc": "0000320193-25-000079"
+  },
+  {
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "old_acc": "0001104659-25-035638",
+   "new_acc": "0001104659-26-040767"
+  },
+  {
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "old_acc": "0001104659-25-035638",
+   "new_acc": "0001104659-26-040767"
+  },
+  {
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "old_acc": "0001652044-25-000014",
+   "new_acc": "0001652044-26-000018"
+  },
+  {
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "old_acc": "0000950170-25-100235",
+   "new_acc": "0001193125-26-323660"
+  },
+  {
+   "ticker": "MU",
+   "section": "risk_factors",
+   "old_acc": "0000723125-25-000028",
+   "new_acc": "0000723125-26-000023"
+  },
+  {
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "old_acc": "0001045810-25-000023",
+   "new_acc": "0001045810-26-000021"
+  },
+  {
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "old_acc": "0001321655-25-000022",
+   "new_acc": "0001321655-26-000011"
+  },
+  {
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "old_acc": "0001628280-25-012407",
+   "new_acc": "0001628280-26-017376"
+  },
+  {
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "old_acc": "0002023554-25-000034",
+   "new_acc": "0001628280-26-057406"
+  },
+  {
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "old_acc": "0000034088-25-000010",
+   "new_acc": "0000034088-26-000045"
+  }
+ ],
+ "samples": [
+  {
+   "id": "AAPL/000079/risk_factors/modified/001",
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "pair": "000123→000079",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.6538,
+   "old": "The Company’s exposure to credit and collectibility risk on its trade receivables is higher in certain international markets and its ability to mitigate such risks may be limited.",
+   "new": "The Company’s exposure to credit and collectibility risk on its trade receivables is higher in certain international markets."
+  },
+  {
+   "id": "AAPL/000079/risk_factors/modified/002",
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "pair": "000123→000079",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.4079,
+   "old": "Further, such an outcome can result in significant monetary damages, disgorgement of revenue or profits, remedial corporate measures or injunctive relief against the Company, and has from time to time required, and can in the future require, the Company to change its business practices and limit the Company’s ability to develop, manufacture, use, import or offer for sale certain products and services, all of which co…",
+   "new": "It can also limit the Company’s ability to enjoin others from using, or to derive value from, its intellectual property rights, and to develop, manufacture, use, import or offer for sale certain products and services, all of which could materially adversely affect the Company’s business, reputation, results of operations, financial condition and stock price."
+  },
+  {
+   "id": "AAPL/000079/risk_factors/unchanged/003",
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "pair": "000123→000079",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "As a result, the value and liquidity of the Company’s cash, cash equivalents and marketable securities may fluctuate substantially.",
+   "new": "As a result, the value and liquidity of the Company’s cash, cash equivalents and marketable securities may fluctuate substantially."
+  },
+  {
+   "id": "AAPL/000079/risk_factors/unchanged/004",
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "pair": "000123→000079",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8857,
+   "old": "The Company’s gross margins are subject to volatility and downward pressure due to a variety of factors, including: continued industry-wide global product pricing pressures and product pricing actions that the Company may take in response to such pressures; increased competition; the Company’s ability to effectively stimulate demand for certain of its products and services; compressed product life cycles; supply shor…",
+   "new": "The Company’s net sales and gross margins are subject to volatility and downward pressure due to a variety of factors, including: continued industry-wide global product pricing pressures and product pricing actions that the Company may take in response to such pressures; increased competition; the Company’s ability to effectively stimulate demand for certain of its products and services; compressed product life cycle…"
+  },
+  {
+   "id": "AAPL/000079/risk_factors/added/005",
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "pair": "000123→000079",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "The outcome of such examinations is inherently uncertain.",
+   "context": [
+    {
+     "similarity": 0.5,
+     "text": "The outcome of litigation or government investigations is inherently uncertain."
+    },
+    {
+     "similarity": 0.1875,
+     "text": "General Risks The price of the Company’s stock is subject to volatility."
+    },
+    {
+     "similarity": 0.1765,
+     "text": "There can be no assurance as to the outcome of these examinations."
+    }
+   ]
+  },
+  {
+   "id": "AAPL/000079/risk_factors/removed/006",
+   "ticker": "AAPL",
+   "section": "risk_factors",
+   "pair": "000123→000079",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "The Company also competes with illegitimate means to obtain third-party digital content and applications.",
+   "context": [
+    {
+     "similarity": 0.2857,
+     "text": "The Company contracts with numerous third parties to offer their digital content to customers."
+    },
+    {
+     "similarity": 0.2308,
+     "text": "The Company has also continued to make changes to its compliance plan in response to feedback and engagement with the Commission."
+    },
+    {
+     "similarity": 0.2,
+     "text": "The Company’s business also requires it to share confidential information with suppliers and other third parties."
+    }
+   ]
+  },
+  {
+   "id": "EVO/040767/management_discussion/modified/001",
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "pair": "035638→040767",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.4536,
+   "old": "The following table provides the reconciliation of net income (loss) to Adjusted EBITDA for the periods presented below: Years Ended December 31, (In € thousands) 2024 2023 2022 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Net income (loss) (196,078) (83,913) (175,655) Interest expense (net) 9,264 2,476 4,814 Tax expense 2,102 3,320 2…",
+   "new": "The following table provides the reconciliation of net income (loss) to Adjusted EBITDA for the periods presented below: Years Ended December 31, (In € thousands) 2025 2024 2023 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Net income (loss) (103,517) (196,078) (83,913) Interest expense (net) 10,018 9,264 2,476 Tax expense…"
+  },
+  {
+   "id": "EVO/040767/management_discussion/modified/002",
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "pair": "035638→040767",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3684,
+   "old": "The gross margin increased to 7.3% in 2024 from (4.8)% in 2023.",
+   "new": "As a result, full year gross margin increased to 26.0% in 2025 from 7.3% in 2024."
+  },
+  {
+   "id": "EVO/040767/management_discussion/unchanged/003",
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "pair": "035638→040767",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 0.9167,
+   "old": "R&D Expenses Our R&D expenses comprise expenses incurred in connection with our in-house discovery platforms and developing new unpartnered pipeline assets as well as overhead expenses for both our partnered and unpartnered R&D projects.",
+   "new": "R&D Expenses Our R&D expenses comprise expenses incurred in connection with our in-house discovery platforms and developing new pipeline assets as well as overhead expenses for both our R&D projects."
+  },
+  {
+   "id": "EVO/040767/management_discussion/unchanged/004",
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "pair": "035638→040767",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8235,
+   "old": "Under this agreement, the total amount will be provided in various tranches from 2023 until 2025.",
+   "new": "Under this agreement, the total amount was provided in various tranches from 2023 until 2025."
+  },
+  {
+   "id": "EVO/040767/management_discussion/added/005",
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "pair": "035638→040767",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "In July 2025, the Company terminated its €250 million senior secured revolving credit facility.",
+   "context": [
+    {
+     "similarity": 0.2667,
+     "text": "In July 2024, the Company secured a €250.0 million senior secured RCF to strengthen its liquidity position, supporting investments, working capital needs, and future growth."
+    },
+    {
+     "similarity": 0.15,
+     "text": "The repayment of loans included mainly the repayment of revolving credit lines."
+    },
+    {
+     "similarity": 0.15,
+     "text": "The repayment of loans included mainly the repayment of revolving credit lines."
+    }
+   ]
+  },
+  {
+   "id": "EVO/040767/management_discussion/removed/006",
+   "ticker": "EVO",
+   "section": "management_discussion",
+   "pair": "035638→040767",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "Cash Flow from Operating Activities Net cash flows from operating activities are primarily derived from partnered projects and the sale of products and services rendered.",
+   "context": [
+    {
+     "similarity": 0.2903,
+     "text": "Our cash flows from operating activities are significantly influenced by our use of cash for operating expenses and working capital to support the business."
+    },
+    {
+     "similarity": 0.2647,
+     "text": "Table of Contents Comparative Cash Flows The following table summarizes the primary sources and uses of cash for each period presented: Year Ended December 31, (In € thousands) 2025 2024 2023 ────────────────────────────────────────────────────────────────────…"
+    },
+    {
+     "similarity": 0.18,
+     "text": "The main components of cash flow from operating activities include the net loss of €(103.5) million, offset by non-cash charges of €140.4 million, which included depreciation and amortization of €99.5 million, income tax expenses of € €16.8 million and Gain on…"
+    }
+   ]
+  },
+  {
+   "id": "EVO/040767/risk_factors/modified/001",
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "pair": "035638→040767",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.6316,
+   "old": "As of December 31, 2024, we had €396.8 million in cash, cash equivalents and investments.",
+   "new": "As of December 31, 2025, we had € 476.4 m in cash, cash equivalents and investments."
+  },
+  {
+   "id": "EVO/040767/risk_factors/modified/002",
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "pair": "035638→040767",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3636,
+   "old": "HR risks Loss of highly qualified staff (key employees) In 2024, we faced significant organizational changes and challenges, including the departure of a long-standing CEO, the appointment of an interim CEO, and challenging financial results.",
+   "new": "HR risks Loss of highly qualified staff (key employees) In 2025, we continued to operate in a dynamic environment amid organizational transformation, financial discipline, and the ongoing execution of the company’s strategic review."
+  },
+  {
+   "id": "EVO/040767/risk_factors/unchanged/003",
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "pair": "035638→040767",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "Any of the foregoing events could have a material adverse effect on the our business, financial condition, results of operations and prospects.",
+   "new": "Any of the foregoing events could have a material adverse effect on the our business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": "EVO/040767/risk_factors/unchanged/004",
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "pair": "035638→040767",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8889,
+   "old": "Ownership and patent risks If our business activities conflict with patents or other intellectual property rights of third parties, activities may be suspended or there may be a legal dispute.",
+   "new": "Ownership and patent risks If our business activities conflict with patents or other IP rights of third parties, activities may be suspended or there may be a legal dispute."
+  },
+  {
+   "id": "EVO/040767/risk_factors/added/005",
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "pair": "035638→040767",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "While we have established provisions for highly probable liabilities as of 31 December 2025, certain contingent liabilities remain based on future events.",
+   "context": [
+    {
+     "similarity": 0.1562,
+     "text": "We have created business continuity plans as well as disaster recovery plans and have insurances for these rare events."
+    },
+    {
+     "similarity": 0.1515,
+     "text": "We have identified material weaknesses in our internal control over financial reporting as of December 31, 2024."
+    },
+    {
+     "similarity": 0.129,
+     "text": "We aim to serve as a source of innovative drug candidates for potential partners."
+    }
+   ]
+  },
+  {
+   "id": "EVO/040767/risk_factors/removed/006",
+   "ticker": "EVO",
+   "section": "risk_factors",
+   "pair": "035638→040767",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "We have prioritized our strategy reset, which will drive a revised operating model, organizational structure, culture, and leadership approach.",
+   "context": [
+    {
+     "similarity": 0.1875,
+     "text": "These developments required further alignment of the organizational structure, operating model, and leadership approach to ensure long-term competitiveness and scalability."
+    },
+    {
+     "similarity": 0.175,
+     "text": "To mitigate this risk, we have strengthened our global HR operating model, with dedicated Centers of Excellence for Talent Management and Organizational Development, Global Workforce Solutions and Digitalization, and Total Rewards."
+    },
+    {
+     "similarity": 0.1613,
+     "text": "While the strategy and vision is defined, it is also clear, that we have a transformation journey ahead."
+    }
+   ]
+  },
+  {
+   "id": "GOOGL/000018/risk_factors/modified/001",
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "pair": "000014→000018",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.5667,
+   "old": "We are incurring costs to build and maintain infrastructure to support cloud computing services, invest in cybersecurity, and hire talent, particularly to support and scale our sales force.",
+   "new": "We are incurring significant and increasing costs and new liabilities, including contingent liabilities, to build and maintain infrastructure to support cloud computing services, invest in cybersecurity, and hire talent."
+  },
+  {
+   "id": "GOOGL/000018/risk_factors/modified/002",
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "pair": "000014→000018",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3696,
+   "old": "We also face other challenges on our platforms, including violations of our content guidelines involving incidents such as attempted election interference; activities that threaten the safety and/or well-being of our users, including minors, on- or off-line; and the spreading of misinformation or disinformation.",
+   "new": "We also face other challenges on our platforms, including attempted election interference; fraud, content inappropriate for minors, misleading or deceptive information, and other types of potentially harmful content."
+  },
+  {
+   "id": "GOOGL/000018/risk_factors/unchanged/003",
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "pair": "000014→000018",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "Some of our data centers are located in areas with a high risk of major earthquakes or other natural disasters.",
+   "new": "Some of our data centers are located in areas with a high risk of major earthquakes or other natural disasters."
+  },
+  {
+   "id": "GOOGL/000018/risk_factors/unchanged/004",
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "pair": "000014→000018",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8788,
+   "old": "Interruption to, interference with, or failure of our complex information technology and communications systems could hurt our ability to effectively provide our products and services, which could harm our reputation, financial condition, and operating results.",
+   "new": "Table of Contents Alphabet Inc. Interruption to, interference with, or failure of our complex information technology and communications systems could hurt our ability to effectively provide our products and services, which could harm our reputation, financial condition, and operating results."
+  },
+  {
+   "id": "GOOGL/000018/risk_factors/added/005",
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "pair": "000014→000018",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "In January 2026, the OECD announced a \"Side-by-Side Safe Harbor\" that exempts US operations of US-parented companies from global minimum tax rules.",
+   "context": [
+    {
+     "similarity": 0.1429,
+     "text": "We are subject to a variety of taxes and tax collection obligations in the U.S. and numerous foreign jurisdictions."
+    },
+    {
+     "similarity": 0.1395,
+     "text": "The presiding judge issued a remedies decision in October 2024 that ordered a variety of alterations to our business models and operations and contractual agreements for Android and Google Play."
+    },
+    {
+     "similarity": 0.1316,
+     "text": "The U.S. has imposed a 1% excise tax on the fair market value of shares repurchased, which could potentially increase in the future."
+    }
+   ]
+  },
+  {
+   "id": "GOOGL/000018/risk_factors/removed/006",
+   "ticker": "GOOGL",
+   "section": "risk_factors",
+   "pair": "000014→000018",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "In the U.S., there is increasing uncertainty as to the federal government's approach to AI regulation going forward, as the continued applicability of the White House's 2023 Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence, which lays out a framework for the U.S. government, among other things, to monitor private sector development of certain foundation models, remai…",
+   "context": [
+    {
+     "similarity": 0.1446,
+     "text": "In August 2024, the US District Court for the District of Columbia ruled against Google, and in December 2025, entered a final judgment requiring remedies, which, among other things, imposes restrictions on how we distribute our services and requires us to sha…"
+    },
+    {
+     "similarity": 0.1351,
+     "text": "Additionally, the increasing adoption of AI technologies, which rely on the collection of large amounts of data and use of such data for training purposes, has led data protection authorities around the world to consider and adopt new and evolving interpretati…"
+    },
+    {
+     "similarity": 0.1286,
+     "text": "At the same time, the White House's Executive Order, Removing Barriers to American Leadership in Artificial Intelligence, prioritizes deregulation, while its AI Action Plan emphasizes accelerating American innovation leadership. 17."
+    }
+   ]
+  },
+  {
+   "id": "MSFT/323660/risk_factors/modified/001",
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "pair": "100235→323660",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.7255,
+   "old": "Changes in the law or interpretations of the law may weaken our ability to prevent third parties from scraping or gathering information or content through use of bots or other measures and using it for their own benefit which could adversely affect our business, financial condition, and results of operations.",
+   "new": "Limitations on our ability to prevent third parties from scraping or gathering information or content through use of bots or other measures and using it for their own benefit due to, among other things, changes in the law, interpretations of law, or increasing use of agentic AI, could adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": "MSFT/323660/risk_factors/modified/002",
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "pair": "100235→323660",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3433,
+   "old": "Finally, if we enable or offer AI solutions that have unintended consequences, unintended usage or customization by our customers and partners, are contrary to our responsible AI policies and practices, or are otherwise controversial because of the impact on human rights, privacy, employment, or other social, economic, or political issues, our reputation, competitive position, business, financial condition, and resul…",
+   "new": "These outcomes may give rise to public controversy, societal concerns, or regulatory actions relating to human rights, privacy, employment, or other social, economic, or political issues, and could adversely affect our reputation, competitive position, business, financial condition, and results of operations."
+  },
+  {
+   "id": "MSFT/323660/risk_factors/unchanged/003",
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "pair": "100235→323660",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "Periodically, we receive such reports directly and investigate them and also cooperate with investigations by U.S. and foreign law enforcement authorities.",
+   "new": "Periodically, we receive such reports directly and investigate them and also cooperate with investigations by U.S. and foreign law enforcement authorities."
+  },
+  {
+   "id": "MSFT/323660/risk_factors/unchanged/004",
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "pair": "100235→323660",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8529,
+   "old": "Failure to comply with content requirements may subject us to enhanced regulatory oversight, civil or criminal liability, or reputational damage, which could adversely affect our business, financial condition, and results of operations.",
+   "new": "Failure to comply with these requirements may subject us to enhanced regulatory oversight, civil or criminal liability, fines and penalties, or other reputational damage, which could adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": "MSFT/323660/risk_factors/added/005",
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "pair": "100235→323660",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "We have experienced and may continue to experience supply constraints, including shortages of semiconductors, networking equipment, power systems, cooling equipment, and other key components.",
+   "context": [
+    {
+     "similarity": 0.1935,
+     "text": "As we continue to expand our business and offerings, we may experience new and novel legal claims."
+    },
+    {
+     "similarity": 0.186,
+     "text": "Challenges or failures in applying security patches to all hardware and devices connected to our systems, including end-of-life and end-of-support equipment, have and may continue to result in unauthorized access to our systems and data in the future."
+    },
+    {
+     "similarity": 0.16,
+     "text": "We may experience supply or quality problems."
+    }
+   ]
+  },
+  {
+   "id": "MSFT/323660/risk_factors/removed/006",
+   "ticker": "MSFT",
+   "section": "risk_factors",
+   "pair": "100235→323660",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "Our AI systems offer users powerful tools and capabilities.",
+   "context": [
+    {
+     "similarity": 0.1667,
+     "text": "Driving customer adoption, usage, and retention of our cloud-based and AI products and services."
+    },
+    {
+     "similarity": 0.1579,
+     "text": "Our AI models and the methodologies used to train them may be flawed."
+    },
+    {
+     "similarity": 0.1579,
+     "text": "Attracting third parties to utilize, build on, and extend our cloud and AI platforms."
+    }
+   ]
+  },
+  {
+   "id": "MU/000023/risk_factors/modified/001",
+   "ticker": "MU",
+   "section": "risk_factors",
+   "pair": "000028→000023",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.8182,
+   "old": "process complexity including number of mask layers and fabrication steps;",
+   "new": "process complexity, including number of mask layers and fabrication steps;"
+  },
+  {
+   "id": "MU/000023/risk_factors/modified/002",
+   "ticker": "MU",
+   "section": "risk_factors",
+   "pair": "000028→000023",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3421,
+   "old": "A deterioration of conditions in regional or worldwide credit markets could limit our ability to obtain external financing to fund our operations and capital expenditures.",
+   "new": "Adverse conditions in the banking system, debt capital markets, or broader financial markets could reduce available sources of liquidity or limit our ability to obtain financing on acceptable terms."
+  },
+  {
+   "id": "MU/000023/risk_factors/unchanged/003",
+   "ticker": "MU",
+   "section": "risk_factors",
+   "pair": "000028→000023",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "In addition, our competitors may increase capital expenditures resulting in future increases in worldwide supply.",
+   "new": "In addition, our competitors may increase capital expenditures resulting in future increases in worldwide supply."
+  },
+  {
+   "id": "MU/000023/risk_factors/unchanged/004",
+   "ticker": "MU",
+   "section": "risk_factors",
+   "pair": "000028→000023",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8462,
+   "old": "Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 20. Government Incentives.",
+   "new": "Financial Statements and Supplementary Data, Notes to Consolidated Financial Statements, Note 20."
+  },
+  {
+   "id": "MU/000023/risk_factors/added/005",
+   "ticker": "MU",
+   "section": "risk_factors",
+   "pair": "000028→000023",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "In recent periods, industry demand has outpaced supply, driving average selling prices higher, but as we and others increase supply, average selling prices may decline, particularly if demand growth slows or declines.",
+   "context": [
+    {
+     "similarity": 0.1905,
+     "text": "In some prior periods, average selling prices for our products have been below our manufacturing costs and we may experience such circumstances in the future."
+    },
+    {
+     "similarity": 0.1842,
+     "text": "We have experienced significant volatility in our average selling prices and may continue to experience such volatility in the future."
+    },
+    {
+     "similarity": 0.1667,
+     "text": "Risks Related to Our Business, Operations, and Industry Volatility in average selling prices for our semiconductor memory and storage products may adversely affect our business."
+    }
+   ]
+  },
+  {
+   "id": "MU/000023/risk_factors/removed/006",
+   "ticker": "MU",
+   "section": "risk_factors",
+   "pair": "000028→000023",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "In periods of significant declines in average selling prices for our products, we have experienced adverse effects on our business and results of operations.",
+   "context": [
+    {
+     "similarity": 0.4194,
+     "text": "Significant declines in average selling prices in future periods could have a material adverse effect on our business, results of operations, or financial condition."
+    },
+    {
+     "similarity": 0.2826,
+     "text": "We have experienced significant volatility in our average selling prices and may continue to experience such volatility in the future due to a variety of factors, including imbalances in the supply of and demand for our products, which may be caused by circums…"
+    },
+    {
+     "similarity": 0.2609,
+     "text": "volatility in average selling prices of our products;"
+    }
+   ]
+  },
+  {
+   "id": "NVDA/000021/risk_factors/modified/001",
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "pair": "000023→000021",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.6481,
+   "old": "Export controls targeting GPUs and semiconductors associated with AI, which have been imposed and are increasingly likely to be further tightened, would further restrict our ability to export our technology, products, or services even though competitors may not be subject to similar restrictions, creating a competitive disadvantage for us and negatively impacting our business and financial results.",
+   "new": "Export controls and other restrictions targeting GPUs and semiconductors associated with AI, which have been imposed and are likely to be more restrictive, would further limit our ability to export our technology, products, or services, creating a competitive disadvantage for us and negatively impacting our business 25 and financial results."
+  },
+  {
+   "id": "NVDA/000021/risk_factors/modified/002",
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "pair": "000023→000021",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3793,
+   "old": "Further, our investments in publicly traded companies could create volatility in our results and may generate losses up to the value of the investment.",
+   "new": "These investments may generate realized and unrealized gains or losses and we could realize losses up to the value of the investments."
+  },
+  {
+   "id": "NVDA/000021/risk_factors/unchanged/003",
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "pair": "000023→000021",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "We have in the past experienced, and may in the future experience, security incidents arising from a failure to properly handle sensitive information or adhere to our security policies and access control mechanisms, including, for example, employees posting company data on third-party websites without permission, and, although no such events have had a material adverse effect on our business, there can be no assuranc…",
+   "new": "We have in the past experienced, and may in the future experience, security incidents arising from a failure to properly handle sensitive information or adhere to our security policies and access control mechanisms, including, for example, employees posting company data on third-party websites without permission, and, although no such events have had a material adverse effect on our business, there can be no assuranc…"
+  },
+  {
+   "id": "NVDA/000021/risk_factors/unchanged/004",
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "pair": "000023→000021",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8571,
+   "old": "We currently and will likely continue to face legal, administrative and regulatory proceedings, claims, demands and/or investigations involving shareholder, consumer, competition and/or other issues relating to our business.",
+   "new": "We currently and will likely continue to face legal, administrative and regulatory proceedings, claims, demands and/or investigations involving shareholder, consumer, competition, intellectual property and/or other issues relating to our business."
+  },
+  {
+   "id": "NVDA/000021/risk_factors/added/005",
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "pair": "000023→000021",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "Such restrictions, if implemented, would favor our foreign competitors and negatively impact our business.",
+   "context": [
+    {
+     "similarity": 0.2,
+     "text": "Such requests may be expensive and burdensome and could negatively impact our business and our relationships with customers, suppliers, and partners."
+    },
+    {
+     "similarity": 0.1818,
+     "text": "All of these factors may negatively impact our gross margins and financial results."
+    },
+    {
+     "similarity": 0.1613,
+     "text": "Compliance with such requirements can be onerous and expensive, could impact our competitive position, and may negatively impact our business operations and ability to manufacture and ship our products."
+    }
+   ]
+  },
+  {
+   "id": "NVDA/000021/risk_factors/removed/006",
+   "ticker": "NVDA",
+   "section": "risk_factors",
+   "pair": "000023→000021",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "The AI Diffusion IFR would confer special benefits on select “Universal Verified End Users”, or UVEU, and lesser benefits on “National Verified End Users”, or NVEU.",
+   "context": [
+    {
+     "similarity": 0.1875,
+     "text": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule."
+    },
+    {
+     "similarity": 0.1481,
+     "text": "In January 2025, the USG published the AI Diffusion IFR in the Federal Register."
+    },
+    {
+     "similarity": 0.1463,
+     "text": "The AI Diffusion IFR would have divided the world into three tiers, relegating most countries to “Tier 2” status, and would have created a complex and burdensome scheme for licensing approvals."
+    }
+   ]
+  },
+  {
+   "id": "PLTR/000011/risk_factors/modified/001",
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "pair": "000022→000011",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.6491,
+   "old": "Any negative outcome from such inquiries or investigations or failure to prevail in any possible civil or criminal litigation could adversely affect our business, reputation, financial condition, results of operations, and growth prospects. 42 We have previously been, and are currently, or in the future may become, involved in a number of legal, regulatory, and administrative inquiries and proceedings, and unfavorabl…",
+   "new": "We have previously been, and are currently, or in the future may become, involved in a number of legal, regulatory, and administrative inquiries and proceedings, and unfavorable outcomes in litigation or other of these matters could negatively impact our business, financial conditions, and results of operations."
+  },
+  {
+   "id": "PLTR/000011/risk_factors/modified/002",
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "pair": "000022→000011",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3704,
+   "old": "Unfavorable media coverage may adversely affect our brand and reputation.",
+   "new": "Unfavorable media coverage, or media coverage that creates or enhances misconceptions or falsehoods about our business or contracts, regardless of its accuracy or the reputability of its source, may adversely affect our brand and reputation."
+  },
+  {
+   "id": "PLTR/000011/risk_factors/unchanged/003",
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "pair": "000022→000011",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "Joint ventures, channel sales relationships, platform partnerships, strategic alliances, and other similar arrangements involve significant investments of both time and resources, and there can be no assurances that they will be successful.",
+   "new": "Joint ventures, channel sales relationships, platform partnerships, strategic alliances, and other similar arrangements involve significant investments of both time and resources, and there can be no assurances that they will be successful."
+  },
+  {
+   "id": "PLTR/000011/risk_factors/unchanged/004",
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "pair": "000022→000011",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.875,
+   "old": "The CPRA went into effect on January 1, 2023 instilling enforcement authority in a new dedicated regulatory body, the California Privacy Protection Agency.",
+   "new": "The CPRA went into effect on January 1, 2023 instilling enforcement authority in a new dedicated regulatory body, the California Privacy Protection Agency (“CPPA”)."
+  },
+  {
+   "id": "PLTR/000011/risk_factors/added/005",
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "pair": "000022→000011",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "An additional three states, Indiana, Kentucky, and Rhode Island, each have enacted legislation that will become effective in 2026.",
+   "context": [
+    {
+     "similarity": 0.2642,
+     "text": "For example, Connecticut, Virginia, Colorado and Utah each has enacted legislation similar to the CCPA and CPRA that took effect in 2023; Florida, Montana, Oregon, and Texas each has enacted similar legislation that took effect in 2024; Tennessee, Iowa, Delawa…"
+    },
+    {
+     "similarity": 0.1429,
+     "text": "We expect that seasonality will continue to materially impact our business in the future and may become more pronounced over time."
+    },
+    {
+     "similarity": 0.129,
+     "text": "In recent years, the United States, the EU, and the U.K. have experienced historically high levels of inflation."
+    }
+   ]
+  },
+  {
+   "id": "PLTR/000011/risk_factors/removed/006",
+   "ticker": "PLTR",
+   "section": "risk_factors",
+   "pair": "000022→000011",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "We have repurchased, and may continue to repurchase, shares of Class A common stock from time to time, as authorized by our Board of Directors, through open market purchases, in privately negotiated transactions or by other means, including through the use of trading plans intended to qualify under Rule 10b5-1 under the Exchange Act, in accordance with applicable securities laws and other restrictions.",
+   "context": [
+    {
+     "similarity": 0.2063,
+     "text": "Volatility or lack of appreciation in the trading price of our Class A common stock may also affect our ability to attract and retain qualified personnel."
+    },
+    {
+     "similarity": 0.2059,
+     "text": "Sales of substantial amounts of our Class A common stock in the public markets or the perception that sales might occur, including sales by our Founders and their affiliates, could cause the trading price of our Class A common stock to decline."
+    },
+    {
+     "similarity": 0.2,
+     "text": "These laws and regulations may impose other added costs on our business, and failure to comply with these or other applicable regulations and requirements, including non-compliance in the past, could lead to claims for damages from our channel partners, penalt…"
+    }
+   ]
+  },
+  {
+   "id": "SKIN/017376/risk_factors/modified/001",
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "pair": "012407→017376",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.6512,
+   "old": "Future licensors may allege that we have breached our license agreement with them, and accordingly seek to terminate our license, which could adversely affect our competitive business position and harm our business prospects. 42 Risks related to our financial condition Our business could also be adversely affected by our inability to repay or refinance existing debt.",
+   "new": "Future licensors may allege that we have breached our license agreement with them, and accordingly seek to terminate our license, which could adversely affect our competitive business position and harm our business prospects."
+  },
+  {
+   "id": "SKIN/017376/risk_factors/modified/002",
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "pair": "012407→017376",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.3462,
+   "old": "Any of the above may materially and adversely affect our business, financial condition and results of operations.",
+   "new": "If we fail to manage our inventory effectively, our results of operations, financial condition and liquidity may be materially and adversely affected."
+  },
+  {
+   "id": "SKIN/017376/risk_factors/unchanged/003",
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "pair": "012407→017376",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 0.9118,
+   "old": "Since our growth strategy depends in part on our ability to penetrate international markets and increase the localization of our products and services, we expect to continue to increase our sales and presence outside the United States, particularly in markets we believe to have high-growth potential.",
+   "new": "Since our growth strategy depends in part on our ability to penetrate international markets and increase the localization of our products and services, we aim to increase our sales and presence outside the United States, particularly in markets we believe to have high-growth potential."
+  },
+  {
+   "id": "SKIN/017376/risk_factors/unchanged/004",
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "pair": "012407→017376",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8788,
+   "old": "For example, the acceptance of new product launches and sales to our providers may not be as high as we anticipate, due to lack of acceptance of the products themselves or their price, or limited effectiveness of our marketing strategies.",
+   "new": "In addition, the acceptance of new product launches and sales to our providers may not be as high as we anticipate, due to lack of acceptance of the products themselves or their price, or limited effectiveness of our marketing strategies."
+  },
+  {
+   "id": "SKIN/017376/risk_factors/added/005",
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "pair": "012407→017376",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "To demonstrate compliance with the essential requirements, medical device manufacturers must undergo a conformity assessment procedure, which varies according to the type of medical device and its (risk) classification.",
+   "context": [
+    {
+     "similarity": 0.5319,
+     "text": "While not mandatory, compliance with these standards is viewed as the easiest way to satisfy the essential requirements as a practical matter as it creates a rebuttable presumption that the device satisfies that essential requirement. 55 To demonstrate complia…"
+    },
+    {
+     "similarity": 0.2131,
+     "text": "In the EU, we must inform the notified body that carried out the conformity assessment of the medical devices that we market or sell in the EU of any planned substantial changes to the quality system or substantial changes to our medical devices that could aff…"
+    },
+    {
+     "similarity": 0.2115,
+     "text": "Except for low-risk medical devices (Class I non-sterile, non-measuring devices), where the manufacturer can self-assess the conformity of its products with the essential requirements (except for any parts which relate to sterility or metrology), a conformity…"
+    }
+   ]
+  },
+  {
+   "id": "SKIN/017376/risk_factors/removed/006",
+   "ticker": "SKIN",
+   "section": "risk_factors",
+   "pair": "012407→017376",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "Examples of executive orders that have already been issued on public health and healthcare topics include orders seeking to withdraw the United States from the World Health Organization, rescind a 2022 order issued under the prior administration to lower the cost of prescription drugs, and address COVID-19 vaccination requirements.",
+   "context": [
+    {
+     "similarity": 0.1304,
+     "text": "The current administration also has issued, and is expected to continue relying upon, executive orders to address a wide range of policy areas, some of which may impact our business and could create significant and unexpected risk or uncertainty related to our…"
+    },
+    {
+     "similarity": 0.1296,
+     "text": "The failure to realize those benefits could have a material adverse effect on our business, financial condition and results of operations."
+    },
+    {
+     "similarity": 0.1273,
+     "text": "We are subject to a variety of privacy and data protection laws and regulations that change frequently and have requirements that vary from jurisdiction to jurisdiction."
+    }
+   ]
+  },
+  {
+   "id": "SNDK/057406/risk_factors/modified/001",
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "pair": "000034→057406",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.6667,
+   "old": "The exclusive forum provisions we included in our certificate of incorporation may limit a stockholder’s ability to bring a claim in a judicial forum of its choosing for disputes with the company or its directors, officers or other employees, which may discourage lawsuits against us and our directors, officers and other employees.",
+   "new": "These exclusive forum provisions may limit a stockholder’s ability to bring a claim in a judicial forum of its choosing for disputes with the Company or its directors, officers or other employees."
+  },
+  {
+   "id": "SNDK/057406/risk_factors/modified/002",
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "pair": "000034→057406",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.4091,
+   "old": "If we are required to make payments pursuant to these indemnities to WDC, we would need to meet those obligations and our financial results could be adversely impacted.",
+   "new": "Similarly, if we are required to make payments pursuant to our indemnification obligations to WDC, such payments could be significant and could adversely affect our business, financial condition, results of operations and cash flows, particularly indemnities relating to our actions that could impact the tax-free nature of the distribution."
+  },
+  {
+   "id": "SNDK/057406/risk_factors/unchanged/003",
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "pair": "000034→057406",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "In addition, our products may be used in a manner that is not intended or anticipated by us, resulting in potential liability.",
+   "new": "In addition, our products may be used in a manner that is not intended or anticipated by us, resulting in potential liability."
+  },
+  {
+   "id": "SNDK/057406/risk_factors/unchanged/004",
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "pair": "000034→057406",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.84,
+   "old": "Because these subcontractors are generally not as well capitalized as our direct original equipment manufacturer customers, this subcontractor model exposes us to increased credit risks.",
+   "new": "Because these subcontractors are generally not as well capitalized as our direct OEM customers, this subcontractor model exposes us to increased credit risks."
+  },
+  {
+   "id": "SNDK/057406/risk_factors/added/005",
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "pair": "000034→057406",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "Our operating results may fluctuate due to changes in demand, industry cycles and the timing of customer deployments, including AI-related data center investments, and our ability to accurately forecast demand as a result of these changing market conditions.",
+   "context": [
+    {
+     "similarity": 0.2545,
+     "text": "Additionally, if the distribution market weakens as a result of technology transitions or a significant change in consumer buying preference, or if we experience significant price declines due to demand changes in the distribution channel, our operating result…"
+    },
+    {
+     "similarity": 0.2,
+     "text": "We are now a smaller and less-diversified company compared to WDC prior to the spin-off and may be more vulnerable to changing market conditions, which could result in greater volatility in our financial results and cash flows."
+    },
+    {
+     "similarity": 0.2,
+     "text": "As a result, a failure to accurately forecast supply and demand could cause us to over-invest or under-invest in inventory, technology transitions or the expansion of Flash Ventures’ capacity."
+    }
+   ]
+  },
+  {
+   "id": "SNDK/057406/risk_factors/removed/006",
+   "ticker": "SNDK",
+   "section": "risk_factors",
+   "pair": "000034→057406",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "removal of directors either with or without cause, by the affirmative vote of the stockholders then entitled to vote at an election of directors having a majority of the voting power of the Company;",
+   "context": [
+    {
+     "similarity": 0.1795,
+     "text": "the inability of our stockholders to act by written consent, which requires all stockholder actions to be taken at a meeting of our stockholders;"
+    },
+    {
+     "similarity": 0.1633,
+     "text": "our Board has the sole power to set the number of directors and to fill any vacancies on our Board, whether such vacancy occurs as a result of an increase in the number of directors or otherwise; no cumulative voting;"
+    },
+    {
+     "similarity": 0.1463,
+     "text": "With or without merit, such matters may be complex, may extend for a protracted period of time, may be very expensive, and the expense may be unpredictable."
+    }
+   ]
+  },
+  {
+   "id": "XOM/000045/risk_factors/modified/001",
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "pair": "000010→000045",
+   "kind": "modified",
+   "stratum": "uniform",
+   "similarity": 0.5862,
+   "old": "The continued adoption of similar legal practices in the European Union or elsewhere would broaden this risk and has begun to be applied to some of our competitors in the European Union. Security concerns.",
+   "new": "The continued adoption of similar legal practices in the European Union or elsewhere would broaden this risk. Security concerns."
+  },
+  {
+   "id": "XOM/000045/risk_factors/modified/002",
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "pair": "000010→000045",
+   "kind": "modified",
+   "stratum": "boundary",
+   "similarity": 0.4186,
+   "old": "A number of countries limit access to their oil and gas resources, including by restricting leasing or permitting activities, or may place resources off-limits from development altogether.",
+   "new": "A number of countries limit access to their oil and gas resources, including by restricting leasing, licensing, or permitting activities directly or indirectly through the influence on these processes by well-funded local or international groups opposing the development of these resources."
+  },
+  {
+   "id": "XOM/000045/risk_factors/unchanged/003",
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "pair": "000010→000045",
+   "kind": "unchanged",
+   "stratum": "uniform",
+   "similarity": 1.0,
+   "old": "Research and development and technological change.",
+   "new": "Research and development and technological change."
+  },
+  {
+   "id": "XOM/000045/risk_factors/unchanged/004",
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "pair": "000010→000045",
+   "kind": "unchanged",
+   "stratum": "boundary",
+   "similarity": 0.8611,
+   "old": "Achieving societal ambitions to reduce greenhouse gas emissions and ultimately achieve net zero will require new technologies and added infrastructure to reduce the cost and increase the scalability of alternative energy sources, as well as technologies such as carbon capture and storage (CCS).",
+   "new": "Achieving societal ambitions to reduce greenhouse gas emissions and ultimately achieve net zero will require new technologies and added infrastructure to reduce the cost and increase the scalability of solutions to reduce emissions, as well as technologies such as carbon capture and storage (CCS)."
+  },
+  {
+   "id": "XOM/000045/risk_factors/added/005",
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "pair": "000010→000045",
+   "kind": "added",
+   "stratum": "uniform",
+   "similarity": null,
+   "new": "Without supportive policies and the innovations they drive, net zero will remain out of reach – for society and for ExxonMobil.",
+   "context": [
+    {
+     "similarity": 0.1562,
+     "text": "In addition, the existence of supportive policies in any jurisdiction is not a guarantee that those policies will continue in the future."
+    },
+    {
+     "similarity": 0.1277,
+     "text": "Achieving societal ambitions to reduce greenhouse gas emissions and ultimately achieve net zero will require new technologies and added infrastructure to reduce the cost and increase the scalability of alternative energy sources, as well as technologies such a…"
+    },
+    {
+     "similarity": 0.125,
+     "text": "The demand for energy and petrochemicals is generally linked closely with broad-based economic activities and levels of prosperity."
+    }
+   ]
+  },
+  {
+   "id": "XOM/000045/risk_factors/removed/006",
+   "ticker": "XOM",
+   "section": "risk_factors",
+   "pair": "000010→000045",
+   "kind": "removed",
+   "stratum": "uniform",
+   "similarity": null,
+   "old": "Market factors may also result in losses from commodity derivatives and other instruments we use to hedge price exposures or for trading purposes.",
+   "context": [
+    {
+     "similarity": 0.4074,
+     "text": "In addition to direct potential impacts on our costs and revenues, market factors such as rates of inflation may indirectly impact our results to the extent such factors reduce general rates of economic growth and therefore energy demand, as discussed under “E…"
+    },
+    {
+     "similarity": 0.1702,
+     "text": "Additionally, we may retain certain liabilities following a divestment and could be held liable for past use or for different liabilities than anticipated, including reversion of decommissioning or other liabilities upon bankruptcy or other default of successo…"
+    },
+    {
+     "similarity": 0.1622,
+     "text": "We may not be able to acquire or divest assets at a price or on the timeline we contemplate in our strategies."
+    }
+   ]
+  }
+ ]
+}

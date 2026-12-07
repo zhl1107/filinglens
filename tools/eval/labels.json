@@ -1,0 +1,336 @@
+{
+ "labeled_by": "模型初标（未人工复核）",
+ "updated_at": "2026-10-17T10:01:31",
+ "labels": {
+  "AAPL/000079/risk_factors/modified/001": {
+   "label": "y",
+   "why": "删掉了「缓释能力有限」这个分句，是真实编辑",
+   "at": "2026-10-17T10:01:31"
+  },
+  "AAPL/000079/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一处论述被重写并合并，内容确实变了",
+   "at": "2026-10-17T10:01:31"
+  },
+  "AAPL/000079/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "AAPL/000079/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版把「gross margins」扩成「net sales and gross margins」，风险范围实质扩大 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "AAPL/000079/risk_factors/added/005": {
+   "label": "n",
+   "why": "旧版有同义句（0.18 / 0.50 各一条），属改写漏配而非真新增",
+   "at": "2026-10-17T10:01:31"
+  },
+  "AAPL/000079/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版该句确已消失，另一期最像的只有 0.29",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/management_discussion/modified/001": {
+   "label": "y",
+   "why": "EBITDA 调节表年份整体前移，数字全变",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/management_discussion/modified/002": {
+   "label": "y",
+   "why": "毛利率由 7.3%/(4.8)% 改为 26.0%/7.3%",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/management_discussion/unchanged/003": {
+   "label": "y",
+   "why": "只删掉 partnered/unpartnered 限定词，风险含义未变",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/management_discussion/unchanged/004": {
+   "label": "n",
+   "why": "「will be provided」→「was provided」，未来义务变成已完成事实 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/management_discussion/added/005": {
+   "label": "y",
+   "why": "新增 2025 年 7 月终止 €250M 授信额度的事实",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/management_discussion/removed/006": {
+   "label": "y",
+   "why": "旧版经营现金流来源那段已消失",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/risk_factors/modified/001": {
+   "label": "y",
+   "why": "现金及投资 396.8M→476.4M，日期与数字都变了",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一 HR 风险按 2024/2025 情形重写",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同（含原文笔误 the our business）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "intellectual property rights→IP rights，纯缩写",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「已就很可能发生的负债计提」的表述",
+   "at": "2026-10-17T10:01:31"
+  },
+  "EVO/040767/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版「已优先推进战略重置」那句已消失",
+   "at": "2026-10-17T10:01:31"
+  },
+  "GOOGL/000018/risk_factors/modified/001": {
+   "label": "y",
+   "why": "新增 significant and increasing costs and new liabilities，并删掉销售团队分句",
+   "at": "2026-10-17T10:01:31"
+  },
+  "GOOGL/000018/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一句框架下违规情形清单整体换掉",
+   "at": "2026-10-17T10:01:31"
+  },
+  "GOOGL/000018/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "GOOGL/000018/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "实质未变；句首「Table of Contents Alphabet Inc.」是页眉残留（这一类还没修，见 XOM/000045/modified/001）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "GOOGL/000018/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增 2026 年 1 月 OECD Side-by-Side Safe Harbor 事实",
+   "at": "2026-10-17T10:01:31"
+  },
+  "GOOGL/000018/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版围绕 2023 年行政令的不确定性整段消失",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MSFT/323660/risk_factors/modified/001": {
+   "label": "y",
+   "why": "句式重构，并新增 increasing use of agentic AI",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MSFT/323660/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一风险重写：从「若我们提供…」改为「这些后果可能引发…」",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MSFT/323660/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MSFT/323660/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版新增 fines and penalties 这一具体后果 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MSFT/323660/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增对半导体/网络设备/供电/制冷等具体短缺项的列举",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MSFT/323660/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版该过渡句已消失",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MU/000023/risk_factors/modified/001": {
+   "label": "y",
+   "why": "同一句只是把 of the following 改成 that，确属改写的判定，但信息量为零（见「stub 引导句」问题）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MU/000023/risk_factors/modified/002": {
+   "label": "n",
+   "why": "两句主题不同（供电短缺 vs 部署规模）；且新版句子里混进了「33 | 2026 10-K」页码页眉，是另一种伪影形态",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MU/000023/risk_factors/unchanged/003": {
+   "label": "n",
+   "why": "新版删掉了「pay our dividend」—— 分红义务不再出现在这句风险里 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MU/000023/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版在清单里新增 energy consumption，且 increased focus→ongoing focus —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MU/000023/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「供应商中断影响运营/成本/创新」的论述",
+   "at": "2026-10-17T10:01:31"
+  },
+  "MU/000023/risk_factors/removed/006": {
+   "label": "n",
+   "why": "旧句内容在另一期仍在（被并进含「29 | 2026 10-K」的长句，相似度被稀释到 0.22）—— 是切分伪影不是删除",
+   "at": "2026-10-17T10:01:31"
+  },
+  "NVDA/000021/risk_factors/modified/001": {
+   "label": "y",
+   "why": "may benefit→have already and may in the future benefit，且受影响的地区从 China 扩到 China/Middle East/other regions",
+   "at": "2026-10-17T10:01:31"
+  },
+  "NVDA/000021/risk_factors/modified/002": {
+   "label": "y",
+   "why": "同一投资风险重写，改动实质",
+   "at": "2026-10-17T10:01:31"
+  },
+  "NVDA/000021/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "NVDA/000021/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "is considering→adopted「Connected Vehicle」restrictions，监管状态从提案变成已生效 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "NVDA/000021/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增对 H200/GB200/GB300 的具体适用说明",
+   "at": "2026-10-17T10:01:31"
+  },
+  "NVDA/000021/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版那句「IFR 会产生下列影响」的引导句已消失",
+   "at": "2026-10-17T10:01:31"
+  },
+  "PLTR/000011/risk_factors/modified/001": {
+   "label": "y",
+   "why": "合规清单从 GDPR 扩到 EU AIA/NIS2/DORA/Data Act，并新增对客户实施的挑战",
+   "at": "2026-10-17T10:01:31"
+  },
+  "PLTR/000011/risk_factors/modified/002": {
+   "label": "y",
+   "why": "新版扩充了「制造或强化误解与虚假信息」的情形",
+   "at": "2026-10-17T10:01:31"
+  },
+  "PLTR/000011/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "PLTR/000011/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "日期与股数全变了（2024→2025、2.7M→2.2M 期权）—— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "PLTR/000011/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增 EU Digital Omnibus Package 的合规不确定性",
+   "at": "2026-10-17T10:01:31"
+  },
+  "PLTR/000011/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版「剩余合同价值/期限 5~7 年」那句已消失（最像的 0.31 是另一句讲剩余价值的定义）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SKIN/017376/risk_factors/modified/001": {
+   "label": "y",
+   "why": "「新一届政府与国会」改为「国内与国际的政治环境」，同一风险的表述整体换了",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SKIN/017376/risk_factors/modified/002": {
+   "label": "y",
+   "why": "化妆品监管变化的时态与确定性都改了（已生效/2025 排期 → 预计明年/已多次推迟）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SKIN/017376/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SKIN/017376/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "新版句尾追加「or we could be forced into bankruptcy or liquidation」—— 新增后果 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SKIN/017376/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「营销与销售受产品注册/标签/进出口等法规约束」的论述",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SKIN/017376/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版内控整改那段已消失",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SNDK/057406/risk_factors/modified/001": {
+   "label": "y",
+   "why": "前十大客户占比的年份与数字整体前移（40/41/47% → 44/40/41%）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SNDK/057406/risk_factors/modified/002": {
+   "label": "y",
+   "why": "从「债务水平影响流动性」改写为「对 Flash Ventures 义务的担保」，是同一财务风险条目的替换",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SNDK/057406/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "逐字相同",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SNDK/057406/risk_factors/unchanged/004": {
+   "label": "y",
+   "why": "original equipment manufacturer and original design manufacturer→OEMs and OEM customers，属缩写替换（措辞变差但风险含义未变）",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SNDK/057406/risk_factors/added/005": {
+   "label": "y",
+   "why": "新增「供给约束影响产品组合/毛利率」的后果句",
+   "at": "2026-10-17T10:01:31"
+  },
+  "SNDK/057406/risk_factors/removed/006": {
+   "label": "u",
+   "why": "旧句「预测需求越来越难」在另一期有 0.32 的近似句（讲多年协议提升可见度），但截断后看不全，无法确定是改写还是真删",
+   "at": "2026-10-17T10:01:31"
+  },
+  "XOM/000045/risk_factors/modified/001": {
+   "label": "n",
+   "why": "新版只是句首粘了页眉「Table of Contents Financial Table of Contents」，正文一字未变 —— 是伪影不是改动",
+   "at": "2026-10-17T10:01:31"
+  },
+  "XOM/000045/risk_factors/modified/002": {
+   "label": "y",
+   "why": "新增 licensing 与「受资助团体间接影响审批」的情形",
+   "at": "2026-10-17T10:01:31"
+  },
+  "XOM/000045/risk_factors/unchanged/003": {
+   "label": "y",
+   "why": "consumer demand→customer or consumer demand，属并列近义词，风险含义未变",
+   "at": "2026-10-17T10:01:31"
+  },
+  "XOM/000045/risk_factors/unchanged/004": {
+   "label": "n",
+   "why": "政策类别从 energy and climate 变成 energy, security, and climate —— 新增「安全」这一维度 —— 漏报",
+   "at": "2026-10-17T10:01:31"
+  },
+  "XOM/000045/risk_factors/added/005": {
+   "label": "n",
+   "why": "旧版有同一句话的早期版本（0.29，被插入成分稀释后低于配对下限），是改写被拆成一删一加",
+   "at": "2026-10-17T10:01:31"
+  },
+  "XOM/000045/risk_factors/removed/006": {
+   "label": "y",
+   "why": "旧版「净零的定义」那句已消失",
+   "at": "2026-10-17T10:01:31"
+  }
+ }
+}
